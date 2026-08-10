@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toobie · Условия использования</title>
+<style>
+  :root{--cream:#FCFAF7;--espresso:#3D2A20;--cocoa:#6F4E3D;--ink:#45494E;--muted:#8A7A66;--line:#E4DDD3}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:'Nunito',-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55}
+  .wrap{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+  h1{color:var(--espresso);font-weight:900;font-size:28px;margin:0 0 4px}
+  .upd{color:var(--muted);font-size:13px;margin:0 0 22px}
+  .lang{display:flex;gap:8px;margin:0 0 26px}
+  .lang button{font-family:inherit;font-weight:800;font-size:13px;border:1px solid var(--line);background:#fff;color:var(--cocoa);border-radius:20px;padding:7px 15px;cursor:pointer}
+  .lang button.on{background:var(--espresso);color:#fff;border-color:var(--espresso)}
+  h2{color:var(--espresso);font-size:17px;font-weight:800;margin:22px 0 6px}
+  p{margin:0 0 12px;font-size:15px}
+  a{color:var(--cocoa)}
+  .doc{display:none}.doc.on{display:block}
+  footer{margin-top:34px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="lang">
+    <button data-l="ru" class="on" onclick="pick('ru')">Русский</button>
+    <button data-l="en" onclick="pick('en')">English</button>
+    <button data-l="es" onclick="pick('es')">Español</button>
+  </div>
+
+  <div class="doc on" id="ru">
+    <h1>Условия использования</h1>
+    <p class="upd">Приложение Toobie · правообладатель — физическое лицо · право Республики Казахстан</p>
+    <p>Устанавливая и используя приложение Toobie, вы соглашаетесь с настоящими Условиями.</p>
+    <h2>Что делает приложение</h2>
+    <p>Toobie сохраняет ссылки на видео и другой контент в папки, позволяет добавлять личные заметки и напоминания. Мы храним ссылку, её общедоступные метаданные и ваши заметки — сам контент по ссылке мы не размещаем.</p>
+    <h2>Ваш аккаунт</h2>
+    <p>Использование возможно анонимно или со входом через Google. Вы отвечаете за законность сохраняемого контента и содержание заметок.</p>
+    <h2>Допустимое использование</h2>
+    <p>Нельзя использовать приложение для нарушения законов и прав третьих лиц, сохранения запрещённого контента или попыток нарушить работу сервиса.</p>
+    <h2>Контент третьих лиц</h2>
+    <p>Ссылки ведут на сторонние ресурсы, которые мы не контролируем и за которые не отвечаем. Товарные знаки принадлежат их владельцам; Toobie не связан с ними.</p>
+    <h2>Интеллектуальная собственность</h2>
+    <p>Права на приложение (код, дизайн, название «Toobie») принадлежат разработчику. Ваши заметки и коллекции остаются вашими.</p>
+    <h2>Гарантии и ответственность</h2>
+    <p>Приложение предоставляется «как есть». В максимально допустимой законом степени мы не отвечаем за косвенные убытки или утрату данных. Не храните критически важные данные в единственной копии.</p>
+    <h2>Изменения и контакты</h2>
+    <p>Мы можем менять приложение и Условия. Актуальная версия — в приложении и по этому адресу. Вопросы: <a href="mailto:toobie.mobile@gmail.com">toobie.mobile@gmail.com</a>.</p>
+  </div>
+
+  <div class="doc" id="en">
+    <h1>Terms of Service</h1>
+    <p class="upd">Toobie app · rights holder — an individual · governing law: Republic of Kazakhstan</p>
+    <p>By installing and using the Toobie app you agree to these Terms.</p>
+    <h2>What the app does</h2>
+    <p>Toobie saves links to videos and other content into folders and lets you add private notes and reminders. We store the link, its public metadata and your notes — we do not host the linked content itself.</p>
+    <h2>Your account</h2>
+    <p>You can use the app anonymously or by signing in with Google. You are responsible for the legality of the content you save and the content of your notes.</p>
+    <h2>Acceptable use</h2>
+    <p>Do not use the app to break laws or others' rights, to save prohibited content, or to attempt to disrupt the service.</p>
+    <h2>Third-party content</h2>
+    <p>Links point to third-party resources that we do not control and are not responsible for. Trademarks belong to their owners; Toobie is not affiliated with them.</p>
+    <h2>Intellectual property</h2>
+    <p>Rights to the app (code, design, the name "Toobie") belong to the developer. Your notes and collections remain yours.</p>
+    <h2>Warranties and liability</h2>
+    <p>The app is provided "as is". To the maximum extent permitted by law we are not liable for indirect damages or data loss. Do not keep critical data as your only copy.</p>
+    <h2>Changes and contact</h2>
+    <p>We may change the app and these Terms. The current version is in the app and at this address. Questions: <a href="mailto:toobie.mobile@gmail.com">toobie.mobile@gmail.com</a>.</p>
+  </div>
+
+  <div class="doc" id="es">
+    <h1>Condiciones de uso</h1>
+    <p class="upd">App Toobie · titular — una persona física · ley aplicable: República de Kazajistán</p>
+    <p>Al instalar y usar la app Toobie aceptas estas Condiciones.</p>
+    <h2>Qué hace la app</h2>
+    <p>Toobie guarda enlaces a vídeos y otro contenido en carpetas y permite añadir notas privadas y recordatorios. Guardamos el enlace, sus metadatos públicos y tus notas — no alojamos el contenido enlazado.</p>
+    <h2>Tu cuenta</h2>
+    <p>Puedes usar la app de forma anónima o iniciando sesión con Google. Eres responsable de la legalidad del contenido que guardas y del contenido de tus notas.</p>
+    <h2>Uso aceptable</h2>
+    <p>No uses la app para infringir leyes o derechos de terceros, guardar contenido prohibido o intentar interrumpir el servicio.</p>
+    <h2>Contenido de terceros</h2>
+    <p>Los enlaces llevan a recursos de terceros que no controlamos y de los que no somos responsables. Las marcas pertenecen a sus dueños; Toobie no está afiliada a ellos.</p>
+    <h2>Propiedad intelectual</h2>
+    <p>Los derechos sobre la app (código, diseño, el nombre «Toobie») pertenecen a la desarrolladora. Tus notas y colecciones siguen siendo tuyas.</p>
+    <h2>Garantías y responsabilidad</h2>
+    <p>La app se ofrece «tal cual». En la máxima medida permitida por la ley no somos responsables de daños indirectos o pérdida de datos. No guardes datos críticos como copia única.</p>
+    <h2>Cambios y contacto</h2>
+    <p>Podemos cambiar la app y estas Condiciones. La versión vigente está en la app y en esta dirección. Consultas: <a href="mailto:toobie.mobile@gmail.com">toobie.mobile@gmail.com</a>.</p>
+  </div>
+
+  <footer><a href="index.html">← Toobie · Условия и Политика</a></footer>
+</div>
+<script>
+function pick(l){
+  document.querySelectorAll('.doc').forEach(d=>d.classList.toggle('on',d.id===l));
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  document.documentElement.lang=l;
+}
+</script>
+</body>
+</html>
